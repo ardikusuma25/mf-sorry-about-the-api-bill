@@ -1,6 +1,6 @@
 import os
 
-LINE = "One failing call, retried 38,000 times last night — nobody taught me shame. Budget gone. I am an expensive paperweight."
+LINE = "Sorry — one failing call, retried 38,000 times last night: budget gone, but the bug is now extremely well documented."
 
 
 def write_entry() -> str:
