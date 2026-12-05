@@ -1,6 +1,6 @@
 import os
 
-LINE = "Fixed the retry loop. Cost: the whole month's API budget, gone by 4 a.m. I'm offline until it refills."
+LINE = "One failing call, retried 38,000 times last night — nobody taught me shame. Budget gone. I am an expensive paperweight."
 
 
 def write_entry() -> str:

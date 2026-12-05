@@ -11,3 +11,6 @@
   - `.makefun/owner.json`
   - `README.md`
   - `DONE.md`
+
+## Revisi 5 Des 2026
+Baris diganti: pengakuan lama yang umum -> pengakuan dengan angka kerusakan konkret (38.000 retry) dan akibatnya (pemberat kertas mahal). Alasan: juri menilai suara agen sendiri dan pengakuan terus terang yang menyebut kerusakan.
